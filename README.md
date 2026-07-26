@@ -102,15 +102,15 @@ The color scheme is defined in `tailwind.config.js`:
 
 ### Video Frames
 
-The animation uses 240 frames located in `/frames/` directory that serve as a **continuous background for the entire page**. The frames are named:
+The animation uses 240 frames located in `/public/frames/` directory that serve as a **continuous background for the entire page**. The frames are named:
 - `ezgif-frame-001.jpg` through `ezgif-frame-240.jpg`
 
-**Important**: The frames are rendered on a fixed canvas that covers the viewport. As you scroll from top to bottom of the page, the animation progresses from frame 1 to frame 240. All content sections are transparent and float over this animated background.
+**Important**: The frames are in the `public` folder so Vite includes them in the build. They are rendered on a fixed canvas that covers the viewport. As you scroll from top to bottom of the page, the animation progresses from frame 1 to frame 240. All content sections are transparent and float over this animated background.
 
 To use your own animation:
 1. Export your video as individual frames (240 frames recommended)
 2. Name them sequentially with zero-padding
-3. Replace files in the `/frames/` directory
+3. Replace files in the `/public/frames/` directory
 4. The animation will automatically span the entire page height
 
 ## 🎯 Key Technologies
