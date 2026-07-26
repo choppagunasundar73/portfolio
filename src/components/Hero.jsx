@@ -8,17 +8,17 @@ const Hero = () => {
       {/* Hero Content */}
       <div className="relative z-10 text-center px-6 py-32">
         <motion.h1
-          className="text-5xl md:text-7xl lg:text-9xl font-bold mb-6 tracking-tight"
+          className="text-4xl md:text-7xl lg:text-9xl font-bold mb-4 md:mb-6 tracking-tight px-4"
           initial={{ opacity: 0, y: 30 }}
           animate={{ opacity: 1, y: 0 }}
           transition={{ duration: 1, delay: 0.3 }}
         >
-          <span className="block mb-2">Guna Sundar</span>
-          <span className="block glow-text text-6xl md:text-8xl">AI & ML Engineer</span>
+          <span className="block mb-1 md:mb-2">Guna Sundar</span>
+          <span className="block glow-text text-3xl md:text-6xl lg:text-8xl">AI & ML Engineer</span>
         </motion.h1>
         
         <motion.p
-          className="text-lg md:text-xl text-gray-300 max-w-2xl mx-auto mb-8"
+          className="text-base md:text-xl text-gray-300 max-w-2xl mx-auto mb-6 md:mb-8 px-4"
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ duration: 1, delay: 0.6 }}

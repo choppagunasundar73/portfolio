@@ -112,7 +112,7 @@ const Skills = () => {
   }, [isInView])
 
   return (
-    <section id="skills" className="relative py-32 px-6 lg:px-12 overflow-hidden">
+    <section id="skills" className="relative py-20 md:py-32 px-4 md:px-6 lg:px-12 overflow-hidden">
       {/* Neural Network Background */}
       <canvas
         ref={canvasRef}

@@ -28,7 +28,7 @@ const Certifications = () => {
   ]
 
   return (
-    <section id="certifications" className="relative py-32 px-6 lg:px-12">
+    <section id="certifications" className="relative py-20 md:py-32 px-4 md:px-6 lg:px-12">
       <div className="max-w-7xl mx-auto">
         <motion.div
           ref={ref}

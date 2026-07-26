@@ -46,7 +46,7 @@ const Projects = () => {
   ]
 
   return (
-    <section id="projects" className="relative py-32 px-6 lg:px-12">
+    <section id="projects" className="relative py-20 md:py-32 px-4 md:px-6 lg:px-12">
       <div className="max-w-7xl mx-auto">
         <motion.div
           ref={ref}
@@ -63,20 +63,20 @@ const Projects = () => {
           >
             Projects
           </motion.span>
-          <h2 className="text-4xl md:text-6xl font-bold mt-4">
+          <h2 className="text-3xl md:text-4xl lg:text-6xl font-bold mt-4">
             Featured Work
           </h2>
         </motion.div>
 
         {/* Project Grid */}
-        <div className="grid md:grid-cols-2 gap-8">
+        <div className="grid md:grid-cols-2 gap-6 md:gap-8">
           {projects.map((project, index) => (
             <motion.div
               key={project.title}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.3 + index * 0.2 }}
-              className="glass-card p-8 rounded-3xl group cursor-pointer relative overflow-hidden"
+              className="glass-card p-6 md:p-8 rounded-3xl group cursor-pointer relative overflow-hidden"
               onClick={() => setSelectedProject(project)}
               whileHover={{ scale: 1.02 }}
             >
@@ -94,13 +94,13 @@ const Projects = () => {
 
               {/* Content */}
               <div className="relative">
-                <h3 className="text-2xl font-bold mb-2 group-hover:text-luxury-blue transition-colors duration-300">
+                <h3 className="text-xl md:text-2xl font-bold mb-2 group-hover:text-luxury-blue transition-colors duration-300">
                   {project.title}
                 </h3>
                 <p className="text-luxury-blue text-sm font-medium mb-4">
                   {project.subtitle}
                 </p>
-                <p className="text-gray-400 leading-relaxed mb-6">
+                <p className="text-gray-400 leading-relaxed mb-6 text-sm md:text-base">
                   {project.description}
                 </p>
 

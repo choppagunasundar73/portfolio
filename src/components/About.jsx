@@ -25,7 +25,7 @@ const About = () => {
   ]
 
   return (
-    <section id="about" className="relative py-32 px-6 lg:px-12">
+    <section id="about" className="relative py-20 md:py-32 px-4 md:px-6 lg:px-12">
       <div className="max-w-7xl mx-auto">
         <motion.div
           ref={ref}
@@ -42,10 +42,10 @@ const About = () => {
           >
             About
           </motion.span>
-          <h2 className="text-4xl md:text-6xl font-bold mt-4 mb-6">
+          <h2 className="text-3xl md:text-4xl lg:text-6xl font-bold mt-4 mb-4 md:mb-6">
             Engineering Intelligence
           </h2>
-          <p className="text-gray-400 text-lg md:text-xl max-w-3xl mx-auto leading-relaxed">
+          <p className="text-gray-400 text-base md:text-lg lg:text-xl max-w-3xl mx-auto leading-relaxed px-2">
             I'm an AI & ML Engineer specializing in building production-ready intelligent systems. 
             Currently focused on <span className="text-white font-medium">AI Automation</span>, 
             <span className="text-white font-medium"> Agentic Workflows</span>, and 
@@ -56,20 +56,20 @@ const About = () => {
         </motion.div>
 
         {/* Feature Cards */}
-        <div className="grid md:grid-cols-3 gap-8 mb-20">
+        <div className="grid md:grid-cols-3 gap-6 md:gap-8 mb-16 md:mb-20">
           {features.map((feature, index) => (
             <motion.div
               key={feature.title}
               initial={{ opacity: 0, y: 30 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.6, delay: 0.4 + index * 0.2 }}
-              className="glass-card p-8 rounded-2xl group"
+              className="glass-card p-6 md:p-8 rounded-2xl group"
             >
               <div className="w-14 h-14 rounded-xl bg-luxury-blue/10 flex items-center justify-center mb-6 group-hover:bg-luxury-blue/20 transition-all duration-300">
                 <feature.icon className="w-7 h-7 text-luxury-blue" />
               </div>
-              <h3 className="text-xl font-semibold mb-3">{feature.title}</h3>
-              <p className="text-gray-400 leading-relaxed">{feature.description}</p>
+              <h3 className="text-lg md:text-xl font-semibold mb-3">{feature.title}</h3>
+              <p className="text-gray-400 leading-relaxed text-sm md:text-base">{feature.description}</p>
             </motion.div>
           ))}
         </div>
@@ -79,9 +79,9 @@ const About = () => {
           initial={{ opacity: 0, y: 30 }}
           animate={isInView ? { opacity: 1, y: 0 } : {}}
           transition={{ duration: 0.8, delay: 0.8 }}
-          className="glass-card p-10 md:p-12 rounded-3xl"
+          className="glass-card p-6 md:p-10 lg:p-12 rounded-3xl"
         >
-          <h3 className="text-2xl md:text-3xl font-bold mb-8 text-center">Core Expertise</h3>
+          <h3 className="text-xl md:text-2xl lg:text-3xl font-bold mb-6 md:mb-8 text-center">Core Expertise</h3>
           <div className="grid md:grid-cols-2 gap-6">
             {[
               'AI & Machine Learning Engineering',
@@ -101,7 +101,7 @@ const About = () => {
                 className="flex items-center space-x-3 group"
               >
                 <div className="w-2 h-2 rounded-full bg-luxury-blue group-hover:scale-150 transition-transform duration-300" />
-                <span className="text-gray-300 group-hover:text-white transition-colors duration-300">{skill}</span>
+                <span className="text-gray-300 group-hover:text-white transition-colors duration-300 text-sm md:text-base">{skill}</span>
               </motion.div>
             ))}
           </div>

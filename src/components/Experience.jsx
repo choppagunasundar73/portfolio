@@ -58,7 +58,7 @@ const Experience = () => {
   ]
 
   return (
-    <section id="experience" className="relative py-32 px-6 lg:px-12">
+    <section id="experience" className="relative py-20 md:py-32 px-4 md:px-6 lg:px-12">
       <div className="max-w-6xl mx-auto">
         <motion.div
           ref={ref}
@@ -75,7 +75,7 @@ const Experience = () => {
           >
             Experience
           </motion.span>
-          <h2 className="text-4xl md:text-6xl font-bold mt-4">
+          <h2 className="text-3xl md:text-4xl lg:text-6xl font-bold mt-4">
             Professional Journey
           </h2>
         </motion.div>
@@ -91,7 +91,7 @@ const Experience = () => {
               initial={{ opacity: 0, y: 50 }}
               animate={isInView ? { opacity: 1, y: 0 } : {}}
               transition={{ duration: 0.8, delay: 0.3 + index * 0.2 }}
-              className={`relative mb-16 md:mb-24 ${
+              className={`relative mb-12 md:mb-16 lg:mb-24 ${
                 index % 2 === 0 ? 'md:pr-12' : 'md:pl-12 md:ml-auto'
               } md:w-1/2`}
             >
@@ -100,16 +100,16 @@ const Experience = () => {
                    style={{ [index % 2 === 0 ? 'right' : 'left']: '-8px' }} />
 
               {/* Experience Card */}
-              <div className="glass-card p-8 rounded-2xl relative group">
+              <div className="glass-card p-6 md:p-8 rounded-2xl relative group">
                 {/* Icon */}
                 <div className={`absolute -top-6 ${index % 2 === 0 ? 'left-8' : 'md:right-8 left-8'} w-12 h-12 rounded-xl bg-luxury-${exp.color === 'blue' ? 'blue' : 'glow'}/10 flex items-center justify-center border border-luxury-blue/20`}>
                   <exp.icon className="w-6 h-6 text-luxury-blue" />
                 </div>
 
                 {/* Header */}
-                <div className="mt-8 mb-6">
-                  <div className="flex flex-wrap items-center gap-3 mb-2">
-                    <h3 className="text-2xl font-bold">{exp.role}</h3>
+                <div className="mt-6 md:mt-8 mb-4 md:mb-6">
+                  <div className="flex flex-wrap items-center gap-2 md:gap-3 mb-2">
+                    <h3 className="text-xl md:text-2xl font-bold">{exp.role}</h3>
                     <span className="px-3 py-1 bg-luxury-blue/10 text-luxury-blue text-xs font-semibold rounded-full">
                       {exp.type}
                     </span>
